@@ -1,0 +1,27 @@
+# Wymagania wstępne do uruchomienia aplikacji
+1. Wymagany jest testrpc dostępny na stronie https://www.npmjs.com/package/ethereumjs-testrpc. Pozwala on stworzyć środowisko testowe (deweloperskie).
+2. Do kompilowania kontraktów wymagany jest kompilator solc. Instrukcja instalacji dostępna jest na stronie http://solidity.readthedocs.io/en/v0.4.21/installing-solidity.html.
+3. Narzędzie konsolowe web3j dostępne na stronie: https://docs.web3j.io/command_line.html
+
+# Kompilowanie kontraktów
+Źródła kontraktów znajdują się w katalogu `resources`. Aby skompilować kontrakt należy w tym katalogu wykonać następującą komendę:
+`solc <plik_z_kontraktem> --bin --abi --optimize -o <katalog_docelowy> --overwrite`
+Skompilowane pliki zostaną zapisane w katalogu `resources/<katalog_docelowy>`. Następnie należy wygenerować javowy kod kontraktu za pomocą komendy:
+`web3j solidity generate <plik_bin> <plik_abi> -p '<nazwa_pakietu>' -o <katalog_docelowy>`
+ 
+Przy czym:
+* `plik_bin` - ścieżka do pliku bin kontraktu utworzonego w poprzednim kroku
+* `plik_abi` - ścieżka do pliku abi kontraktu utworzonego w poprzednim kroku
+* `nazwa_pakietu` - nazwa pakietu javow'ego, do którego zostanie wygenerowany kod javo'wy kontraktu (w projekcie wykorzystywany jest pakiet o nazwie "contracts")
+* `katalog_docelowy` - ścieżka do katalogu, do którego zostanie wygenerowany kod
+
+# Uruchamianie aplikacji
+W celu uruchomienia prototypu należy wykonać następujące kroki:
+1. Uruchomić testrpc:
+`testrpc --account="0xa83ba49edf4ec6b0516b688a2b35eb1839322992d641e0ec41228720f2684f5e,100000000000000000000"`
+
+Opcja `--account`` pozwala stworzyć konto z podanym kluczem prywatnym i z określoną ilością wei. Można użyć tej opcji kilkukrotnie w celu stworzenia kilku kont.
+
+2. Jeżeli nie był wcześniej kompilowany, należy skompilować kontrakt zgodnie z instrukcją opisaną w poprzedniej sekcji.
+
+3. Uruchomić aplikację. Zostanie uruchomiony interaktywny klient konsolowy.
