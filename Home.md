@@ -34,6 +34,8 @@ Przy czym:
 * privKey - klucz prywatny podany przy zakładaniu konta (poprzedzony `0x`)
 * pubKey - klucz publiczny wygenerowany przez testrpc (poprzedzony `0x`)
 
+Spowoduje to dodanie użytkowników w aplikacji.
+
 2. Jeżeli nie był wcześniej kompilowany, należy skompilować kontrakt zgodnie z instrukcją opisaną w poprzedniej sekcji.
 
-3. Uruchomić aplikację. Zostanie uruchomiony interaktywny klient konsolowy.
+3. Uruchomić aplikację. Zostanie uruchomiony interaktywny klient konsolowy, który wyświetli dostępne opcje. Niektóre z nich wymagają podania dodatkowych parametrów co jest pokazane przy użyciu nawiasów kwadratowych (przykładowo do zalogowania wymagane jest podanie loginu, co w wyświetlanym menu pokazane jest przez wyświetlenie przy tej opcji napisu `[username]`). 
