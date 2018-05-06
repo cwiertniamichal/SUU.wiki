@@ -1,7 +1,7 @@
 # Wymagania wstępne do uruchomienia aplikacji
 1. Wymagany jest testrpc dostępny na stronie [npmjs](https://www.npmjs.com/package/ethereumjs-testrpc). Pozwala on stworzyć środowisko testowe (deweloperskie).
-2. Do kompilowania kontraktów wymagany jest kompilator solc. Instrukcja instalacji dostępna jest na stronie http://solidity.readthedocs.io/en/v0.4.21/installing-solidity.html.
-3. Narzędzie konsolowe web3j dostępne na stronie: https://docs.web3j.io/command_line.html
+2. Do kompilowania kontraktów wymagany jest kompilator solc. Instrukcja instalacji dostępna jest na stronie [solidity](http://solidity.readthedocs.io/en/v0.4.21/installing-solidity.html).
+3. Narzędzie konsolowe web3j dostępne na stronie [web3j](https://docs.web3j.io/command_line.html).
 
 # Kompilowanie kontraktów
 Źródła kontraktów znajdują się w katalogu `resources`. Aby skompilować kontrakt należy w tym katalogu wykonać następującą komendę:
