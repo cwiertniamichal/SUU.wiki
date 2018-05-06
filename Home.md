@@ -22,9 +22,17 @@ Przy czym:
 W celu uruchomienia prototypu należy wykonać następujące kroki:
 1. Uruchomić testrpc:
 
-`testrpc --account=\"0xa83ba49edf4ec6b0516b688a2b35eb1839322992d641e0ec41228720f2684f5e,100000000000000000000\"`
+`testrpc --account="0xa83ba49edf4ec6b0516b688a2b35eb1839322992d641e0ec41228720f2684f5e,100000000000000000000"`
 
-Opcja `--account`` pozwala stworzyć konto z podanym kluczem prywatnym i z określoną ilością wei. Można użyć tej opcji kilkukrotnie w celu stworzenia kilku kont.
+Opcja `--account` pozwala stworzyć konto z podanym kluczem prywatnym i z określoną ilością wei. Można użyć tej opcji kilkukrotnie w celu stworzenia kilku kont. Konta można następnie dodać w pliku `resources/app.properties` poprzez dodanie następujących wpisów:
+
+* `<nazwa_użytkownika>PrivKey=<privKey>`
+* `<nazwa_użytkownika>PubKey=<pubKey>`
+
+Przy czym:
+* nazwa_użytkownika - login użytkownika
+* privKey - klucz prywatny podany przy zakładaniu konta (poprzedzony `0x`)
+* pubKey - klucz publiczny wygenerowany przez testrpc (poprzedzony `0x`)
 
 2. Jeżeli nie był wcześniej kompilowany, należy skompilować kontrakt zgodnie z instrukcją opisaną w poprzedniej sekcji.
 
