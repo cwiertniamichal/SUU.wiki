@@ -5,8 +5,11 @@
 
 # Kompilowanie kontraktów
 Źródła kontraktów znajdują się w katalogu `resources`. Aby skompilować kontrakt należy w tym katalogu wykonać następującą komendę:
+
 `solc <plik_z_kontraktem> --bin --abi --optimize -o <katalog_docelowy> --overwrite`
+
 Skompilowane pliki zostaną zapisane w katalogu `resources/<katalog_docelowy>`. Następnie należy wygenerować javowy kod kontraktu za pomocą komendy:
+
 `web3j solidity generate <plik_bin> <plik_abi> -p '<nazwa_pakietu>' -o <katalog_docelowy>`
  
 Przy czym:
@@ -18,6 +21,7 @@ Przy czym:
 # Uruchamianie aplikacji
 W celu uruchomienia prototypu należy wykonać następujące kroki:
 1. Uruchomić testrpc:
+
 `testrpc --account="0xa83ba49edf4ec6b0516b688a2b35eb1839322992d641e0ec41228720f2684f5e,100000000000000000000"`
 
 Opcja `--account`` pozwala stworzyć konto z podanym kluczem prywatnym i z określoną ilością wei. Można użyć tej opcji kilkukrotnie w celu stworzenia kilku kont.
